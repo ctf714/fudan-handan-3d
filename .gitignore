@@ -1,0 +1,12 @@
+# Dependencies & build output
+node_modules/
+viewer/node_modules/
+viewer/dist/
+*.tsbuildinfo
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
